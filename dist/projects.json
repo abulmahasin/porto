@@ -1,0 +1,399 @@
+[
+  {
+    "place": "AKARIS",
+    "category": "Web & mobile",
+    "title": "AKARIS",
+    "organization": "Yayasan Al Kautsar Bandar Lampung",
+    "hook": "One system helps HR manage shifts, attendance and payroll for more than 300 employees at Al Kautsar.",
+    "summary": "I built AKARIS (Al Kautsar Resource Information System) for more than 300 employees at Yayasan Al Kautsar. HR manages schedules, attendance and payroll on the web. Employees use the Android or iOS app to check shifts, clock in and out, and request leave.",
+    "skills": "Laravel • Flutter • Web • Android • iOS",
+    "cover": "media/akaris/overview.webp",
+    "play": "https://play.google.com/store/apps/details?id=com.alkautsar.hris",
+    "apple": "",
+    "screens": [
+      [
+        "media/akaris/dashboard.webp",
+        "Daily schedule",
+        "The home screen shows the current shift and events that are open for check-in."
+      ],
+      [
+        "media/akaris/event.webp",
+        "Event check-in",
+        "An event can require a photo, a location check, or both. The app shows the rules before the employee checks in."
+      ],
+      [
+        "media/akaris/history.webp",
+        "Attendance history",
+        "Even when a shift ends after midnight, both times appear in a single record. AKARIS also flags early departures."
+      ],
+      [
+        "media/akaris/check-in.webp",
+        "Location check",
+        "For shifts tied to a specific location, the app checks that employees are within range before asking for a selfie."
+      ],
+      [
+        "media/akaris/overview.webp",
+        "Employee services",
+        "One app brings together attendance, leave requests and payroll."
+      ],
+      [
+        "media/akaris/play.webp",
+        "Google Play release",
+        "AKARIS is available on Google Play and the App Store."
+      ],
+      [
+        "media/akaris/hr-dashboard.webp",
+        "Admin dashboard",
+        "HR can check daily attendance and pending leave at a glance. Shortcuts lead to the work calendar, announcements and attendance monitoring. The payroll menu lets administrators review adjustments and process monthly pay."
+      ],
+      [
+        "media/akaris/analytics.webp",
+        "Attendance analytics",
+        "HR can filter attendance by department, compare monthly trends and export the results. Employee identifiers are hidden in this preview."
+      ],
+      [
+        "media/akaris/hr-portal.webp",
+        "HR portal",
+        "The AKARIS website brings employee records, time off, attendance and payroll together. Staff can also access the mobile app from this page."
+      ]
+    ],
+    "webStart": 6,
+    "modules": [
+      [
+        "Employee records and team attendance",
+        "HR keeps job titles and team assignments up to date. Managers can see who’s at work today as soon as they open the Android app."
+      ],
+      [
+        "Employee self-service on Android and iOS",
+        "Employees can check their schedule, open announcements and read inbox messages. The calendar shows holidays, events and birthdays. The app also provides password recovery, privacy information and an overview of AKARIS."
+      ],
+      [
+        "Forms on Android",
+        "HR can create or copy forms, customize fields, publish forms, extend deadlines and request changes to individual responses. Employees get a notification on Android and can attach files or photos and edit answers when allowed."
+      ],
+      [
+        "Attendance on and offline",
+        "Employees can clock in and out without internet access and check in at events. AKARIS checks shifts, GPS locations and photos, and flags suspicious location data. Location rules adapt when employees move sites or have no assigned workplace."
+      ],
+      [
+        "Shift schedules",
+        "HR builds recurring schedules from shift templates and sets rules for national, special and company holidays. The app explains when check-in is unavailable. The calendar shows leave and shift changes as they happen. Undoing a change restores the original shift without losing attendance records."
+      ],
+      [
+        "Leave requests and balances",
+        "Employees can check their balance, delegate work and track requests. AKARIS flags dates that overlap with pending or approved leave. It accounts for holidays and limits per leave cycle, then updates balances and sends alerts."
+      ],
+      [
+        "Approval workflows",
+        "HR defines approval groups, assigns reviewers and sets the order of approval. The same rules route requests from the mobile app to the right people."
+      ],
+      [
+        "Attendance reports and audit history",
+        "HR can monitor live attendance on a map, review daily activity and open monthly records for each employee. Reports support filters, calculated totals and exports. Corrections and deletions are logged."
+      ],
+      [
+        "Account activation and access",
+        "Admins can find inactive accounts by unit or position, email activation links individually or in bulk, and send password resets. They manage self-service settings, update roles immediately and deactivate or delete accounts. Sensitive permissions are reserved for super admins."
+      ],
+      [
+        "Employee requests and administration",
+        "Employees can request changes to their records and submit feedback. Administrators can manage visitors and issue formal warning letters (SP)."
+      ]
+    ],
+    "payroll": [
+      [
+        "Base pay and performance allowances",
+        "The salary structure follows a grade and rank system similar to Indonesia’s civil service (ASN). The active pay scale sets each employee’s base salary. Results from the annual DP2T assessment determine the performance allowance."
+      ],
+      [
+        "Pay scales and salary increases",
+        "HR can import or copy a pay scale, apply a percentage increase, exclude specific grades and round salary amounts. AKARIS warns about unsaved changes before HR activates a new scale."
+      ],
+      [
+        "Monthly payroll and deductions",
+        "HR sets pay dates, cutoffs and prorating rules. Each payroll run accounts for employee salaries, allowances, BPJS social insurance contributions and taxes. Social fund deductions apply only to selected employees. HR can also manage employee loans."
+      ],
+      [
+        "Tax simulation",
+        "HR can compare income tax calculations with and without the effective rate method (TER)."
+      ]
+    ]
+  },
+  {
+    "place": "AC service",
+    "title": "AC Maintenance Request",
+    "category": "Operations",
+    "organization": "Independent project · Facilities management",
+    "layout": "ac",
+    "infographic": "media/ac/benefits.webp",
+    "webStart": 6,
+    "hook": "What happens when an AC unit stops cooling? Follow a repair from the first report to the final check.",
+    "summary": "I built a web portal for admins to schedule maintenance and assign repairs. Technicians use the mobile app to scan an AC unit’s QR code, check past repairs and upload photos of their work. The person who reported the problem can then confirm that the AC works again.",
+    "skills": "Service scheduling • QR identification • Work orders • Repair verification",
+    "screens": [
+      [
+        "media/ac/tasks.webp",
+        "Technician tasks",
+        "Technicians can find jobs by work order, AC code or location, then filter by status."
+      ],
+      [
+        "media/ac/units.webp",
+        "Unit overview",
+        "Building managers can check which units are operating and track repair requests."
+      ],
+      [
+        "media/ac/report.webp",
+        "Report a fault",
+        "Room coordinators can report a fault and verify completed repairs from the same screen."
+      ],
+      [
+        "media/ac/scan.webp",
+        "QR identification",
+        "Scan the label to see a unit’s repair history. Manual entry is available when the camera cannot be used."
+      ],
+      [
+        "media/ac/history.webp",
+        "Repair history",
+        "Review the work order and the technician’s notes before confirming a repair."
+      ],
+      [
+        "media/ac/trends.webp",
+        "Service trends",
+        "Compare service activity over time and check the number of working units in each building."
+      ],
+      [
+        "media/ac/dashboard.webp",
+        "Operations dashboard",
+        "Admins switch between clients, review repair requests and issue work orders for individual AC units."
+      ],
+      [
+        "media/ac/schedule.webp",
+        "Maintenance schedule",
+        "Filter by location, frequency or status to find overdue services and units without a maintenance plan."
+      ],
+      [
+        "media/ac/portal.webp",
+        "Admin portal",
+        "A sample weekly schedule shows how admins plan maintenance, monitor temperatures and manage work orders."
+      ],
+      [
+        "media/ac/login.webp",
+        "Admin sign-in",
+        "Admins sign in to schedule maintenance every one, three or six months and assign work to technicians."
+      ]
+    ]
+  },
+  {
+    "place": "CSMHR",
+    "category": "Enterprise",
+    "title": "CSMHR",
+    "organization": "Barokah Perkasa Group",
+    "layout": "csmhr",
+    "webStart": 0,
+    "hook": "From performance reviews to crew changes, CSMHR helps HR support more than 750 employees across nine business units.",
+    "summary": "I built CSMHR for Barokah Perkasa Group. It helps HR manage employee records, performance reviews and crew changes across nine business units. A 360° review cycle that used to take one to two months now takes just a few days.",
+    "skills": "Enterprise HRIS • Web application • 750+ employees",
+    "screens": [
+      [
+        "media/csmhr/dashboard.webp",
+        "Employee dashboard",
+        "This dashboard mockup shows how employees access their job descriptions, performance indicators and leave calendar."
+      ],
+      [
+        "media/csmhr/shortcuts.webp",
+        "Quick links",
+        "This mockup shows shortcuts for adding employees, checking leave balances and opening competency reports."
+      ],
+      [
+        "media/csmhr/review.svg",
+        "360° review results",
+        "An anonymized excerpt from the competency report. Open the chart to compare core and technical skills. A positive gap means the assessed level exceeds the target."
+      ]
+    ],
+    "modules": [
+      [
+        "KPI",
+        "Employees submit monthly results against targets for supervisors to review and approve."
+      ],
+      [
+        "PI",
+        "Each job description has performance indicators with targets and weights."
+      ],
+      [
+        "Time Off",
+        "Employees check leave balances and submit requests for approval."
+      ],
+      [
+        "360° Performance Review",
+        "Managers, peers and direct reports contribute to a single competency report."
+      ],
+      [
+        "HR letters and warnings",
+        "HR manages employee letters and tracks formal warnings."
+      ],
+      [
+        "Employee Management",
+        "HR maintains employee records and monitors contract renewals."
+      ],
+      [
+        "Crew Change Management",
+        "Coordinators plan vessel assignments and schedule crew rotations."
+      ]
+    ],
+    "review": [
+      {
+        "title": "Core competencies",
+        "rows": [
+          [
+            "Service excellence",
+            2,
+            1
+          ],
+          [
+            "Teamwork",
+            2,
+            1
+          ],
+          [
+            "Professionalism",
+            2,
+            1
+          ],
+          [
+            "Integrity",
+            2,
+            1
+          ],
+          [
+            "Discipline",
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "title": "Technical competencies",
+        "rows": [
+          [
+            "Accounts payable & accounts receivable",
+            2,
+            3
+          ],
+          [
+            "Banking instruments",
+            2,
+            3
+          ],
+          [
+            "Tax management",
+            2,
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "place": "Education",
+    "category": "Education",
+    "title": "Dormitory management",
+    "organization": "Yayasan Al Kautsar",
+    "summary": "I built a tool for dorm staff to track attendance at activities, leave requests and disciplinary records. Supervisors use it to review activities and calculate pay for residential staff.",
+    "skills": "Laravel • MySQL • Reporting",
+    "screenshot": ""
+  },
+  {
+    "place": "KPI",
+    "category": "Enterprise",
+    "title": "KPI-PI Dashboard",
+    "organization": "Independent project · Web & mobile",
+    "summary": "The dashboard pulls employee details, business units and reporting lines from the company’s HR system. Employees enter their monthly KPI and PI results. Managers can ask for revisions or approve the figures. Reports show approved scores by employee, month and business unit.",
+    "skills": "Flutter • Laravel • Analytics",
+    "screenshot": "",
+    "layout": "kpi",
+    "webStart": 0,
+    "hook": "Enter monthly results as an employee, then switch roles to review them and see the final report.",
+    "screens": [
+      [
+        "media/kpi/trends.svg",
+        "Monthly scores",
+        "Sample data for three fictional business units. The annual score is the average of 12 monthly scores."
+      ],
+      [
+        "media/kpi/dashboard.webp",
+        "KPI dashboard",
+        "The original dashboard compares monthly results and filters performance indicators by year, month, business unit and division."
+      ],
+      [
+        "media/kpi/login.webp",
+        "Sign in",
+        "Employees and managers use their company accounts to access the KPI-PI dashboard."
+      ]
+    ]
+  },
+  {
+    "place": "Archive",
+    "category": "Operations",
+    "title": "Digital archive & attendance",
+    "organization": "Meraseti Group",
+    "summary": "I built a searchable archive for HR documents and warning letters. I also connected the company’s HR system to its attendance provider.",
+    "skills": "Document management • API integration",
+    "screenshot": ""
+  },
+  {
+    "place": "Studio",
+    "category": "Creative",
+    "title": "Warehouse visualization & web",
+    "organization": "Meraseti Group",
+    "summary": "I created a 3D warehouse model in SketchUp to help the logistics team plan the layout. I also designed visual materials for the brand and maintained the company website.",
+    "skills": "SketchUp • 3D visualization • Web",
+    "screenshot": ""
+  },
+  {
+    "place": "Mail",
+    "category": "Operations",
+    "title": "Correspondence manager",
+    "organization": "Administrative tools",
+    "summary": "I built an app that lets staff log incoming and outgoing letters, keep attachments with each letter and forward it to the person responsible for follow-up.",
+    "skills": "Web • Workflow automation",
+    "screenshot": ""
+  },
+  {
+    "place": "DMA",
+    "title": "DMA Mobile",
+    "category": "Operations",
+    "organization": "Yayasan Al Kautsar Bandar Lampung",
+    "hook": "Employees report damage from their phones. Admins review each request and send the job to a technician.",
+    "summary": "I built DMA Mobile so employees can report damage and track repairs from their phones. Admins review requests on the web, approve them and assign a technician. Technicians see their assignments in the app.",
+    "skills": "Mobile app • Web admin • Repair approvals • Work orders",
+    "webStart": 3,
+    "screens": [
+      [
+        "media/dma/tasks.webp",
+        "Technician tasks",
+        "Technicians can search by location, check priorities and see new assignments separately from repairs already in progress."
+      ],
+      [
+        "media/dma/report.webp",
+        "Employee reports",
+        "Employees can report a faulty AC unit and check whether a request is awaiting review, in progress or complete."
+      ],
+      [
+        "media/dma/login.webp",
+        "Mobile sign-in",
+        "Employees and technicians sign in to DMA Mobile to access the tools for their role."
+      ],
+      [
+        "media/dma/web.webp",
+        "Admin sign-in",
+        "The web portal introduces the repair process and gives administrators access to the request queue."
+      ],
+      [
+        "media/dma/dashboard.webp",
+        "Admin dashboard",
+        "Admins open pending tickets for review and approval, assign technicians and monitor completion rates. Stock alerts flag materials that need replenishment."
+      ]
+    ],
+    "layout": "dma"
+  }
+]

@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0c0c">
+  <script>try { if (localStorage.getItem("portfolio-theme")==="orange") document.documentElement.dataset.theme="orange" } catch {}</script>
+  <title>Abul Mahasin — Full-Stack Developer</title>
+  <meta name="description" content="Software by Abul Mahasin. Explore AKARIS, DMA Mobile, AC Maintenance Request and CSMHR, an enterprise HRIS with 360° performance reviews.">
+  <link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="media/avatar.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="front.css">
+  <link rel="stylesheet" href="expressions.css">
+  <link rel="stylesheet" href="akaris.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%23ff5522'/%3E%3C/svg%3E">
+  <script src="language.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="portrait.js" defer></script>
+  <script src="avatar.js" defer></script>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.6" ry="10"/><path d="M2 12h20M4 6.5q8 3 16 0M4 17.5q8-3 16 0"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+  <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></symbol>
+  <symbol id="list" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H4v12h1"/></symbol>
+</svg>
+<main>
+<div class="stage">
+ <section class="front" aria-label="Introduction">
+  <div class="guides" aria-hidden="true">
+    <i></i><i></i><i></i><i></i>
+    <b></b><b></b><b></b>
+  </div>
+  <header>
+    <div class="location"><svg><use href="#globe"/></svg>Indonesia <time id="clock"></time></div>
+    <div class="links">
+      <a href="#work">Projects<sup>9</sup></a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div id="languages" role="group" aria-label="Language">
+      <button data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button data-lang="id" lang="id" aria-label="Bahasa Indonesia" aria-pressed="false">ID</button>
+    </div>
+    <button id="themeButton" type="button">Orange</button>
+    <button id="menuButton" aria-expanded="false" aria-label="Navigation menu" aria-controls="nav"><svg><use href="#menu"/></svg></button>
+    <nav id="nav" aria-label="Menu">
+      <a href="#work">Projects</a><a href="#experience">Experience</a><a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="Abul-Mahasin.pdf" download><svg><use href="#download"/></svg>Download CV</a>
+    </nav>
+  </header>
+  <div class="ghost" aria-hidden="true">Developer</div>
+  <div id="model" tabindex="0" aria-label="Drag to rotate Abul’s portrait" title="Drag to rotate">
+    <img id="avatarImage" alt="3D avatar of Abul Mahasin wearing black glasses" src="media/avatar.webp" fetchpriority="high">
+    <canvas id="mesh" aria-hidden="true"></canvas>
+  </div>
+  <div class="statement">
+    <p>I build web and mobile apps for schools, shipping companies and HR teams.</p>
+    <a href="Abul-Mahasin.pdf" download><svg><use href="#download"/></svg>Download CV</a>
+  </div>
+  <div id="faces" role="group" aria-label="Expression">
+    <button type="button" aria-pressed="true"><span><img src="media/avatar.webp" alt="" draggable="false"></span>Neutral</button>
+    <button type="button" aria-pressed="false"><span><img src="media/views/smile.webp" alt="" draggable="false"></span>Smile</button>
+    <button type="button" aria-pressed="false"><span><img src="media/views/laugh.webp" alt="" draggable="false"></span>Laugh</button>
+  </div>
+  <button class="print" data-project="0" aria-label="Explore AKARIS for web, Android and iOS">
+    <span class="devices paired"><img src="media/akaris/hr-dashboard.webp" alt="Admin web"><img src="media/akaris/dashboard.webp" alt="Mobile app"></span>
+    <span><b>AKARIS</b><em>+</em></span>
+  </button>
+  <div class="signature">
+    <span><b aria-hidden="true">&lt;/&gt;</b> Full-Stack Developer</span>
+    <h1>Abul Mahasin</h1>
+  </div>
+  <a class="mobileWork" href="#work">View projects</a>
+ </section>
+</div>
+<div class="wrap">
+  <div class="tech" aria-label="Technologies">
+    <span><img src="media/stack/laravel.svg" alt="">Laravel</span>
+    <span><img src="media/stack/nestjs.svg" alt="">NestJS</span>
+    <span><img src="media/stack/nextdotjs.svg" alt="">Next.js</span>
+    <span><img src="media/stack/flutter.svg" alt="">Flutter</span>
+    <span><img src="media/stack/mysql.svg" alt="">MySQL</span>
+    <span><img src="media/stack/docker.svg" alt="">Docker</span>
+  </div>
+  <section id="work" class="block">
+    <div class="workHead"><h2 id="workTitle">Selected work<span class="dot">.</span></h2>
+      <button class="pill outline" id="indexToggle" aria-expanded="false" aria-controls="archive"><svg><use href="#list"/></svg><span>All projects</span></button>
+    </div>
+    <div id="covers"></div>
+    <div id="archive" hidden>
+      <div id="filters" role="group" aria-label="Filter projects"></div>
+      <div id="rows"></div>
+    </div>
+    <noscript>Enable JavaScript to explore the projects.</noscript>
+  </section>
+  <section id="experience" class="block split">
+    <h2>Experience<span class="dot">.</span></h2>
+    <div class="jobs">
+      <article>
+        <div class="meta"><span class="copy" lang="en">Independent work</span><span class="copy" lang="id">Proyek mandiri</span></div>
+        <h3>Full-Stack Developer</h3>
+        <p><span class="copy" lang="en">I built two apps independently. One helps technicians keep track of AC repairs. The other lets employees report their monthly results and get feedback from their managers through a dashboard linked to the company’s HR system.</span><span class="copy" lang="id">Dua proyek ini saya kerjakan secara mandiri. Aplikasi pertama membantu teknisi memantau perbaikan AC. Lewat aplikasi kedua, karyawan bisa melaporkan capaian bulanan dan menerima masukan dari atasan. Aplikasi ini terhubung dengan sistem kepegawaian perusahaan.</span></p>
+        <button data-project="1">AC Maintenance Request <span>+</span></button>
+        <button data-project="4">KPI-PI Dashboard <span>+</span></button>
+      </article>
+      <article>
+        <div class="meta">Dec 2024 – Present &nbsp; / &nbsp; Lampung</div>
+        <h3>Yayasan Al Kautsar Bandar Lampung</h3>
+        <strong>Full-Stack Developer · Business Process Automation</strong>
+        <p><span class="copy" lang="en">I build and maintain the systems that staff at Al Kautsar use every day. I work with each team to understand what takes up their time, then design tools that let them share data and cut down on paperwork.</span><span class="copy" lang="id">Di Al Kautsar, saya mengembangkan dan merawat aplikasi yang dipakai sehari-hari di berbagai unit yayasan. Saya mulai dengan mencari tahu pekerjaan apa yang paling menyita waktu, lalu merancang cara agar tim bisa berbagi data dan mengurangi pekerjaan manual.</span></p>
+        <details class="contributions">
+          <summary><span class="copy" lang="en">What I built</span><span class="copy" lang="id">Yang saya kerjakan</span></summary>
+          <ul class="outcomes">
+          <li><span class="copy" lang="en">I brought employee records, attendance, shifts, leave and overtime into <strong>one HR system</strong>. HR uses the same records to run payroll each month.</span><span class="copy" lang="id">Saya menyatukan data pegawai, kehadiran, jadwal kerja, cuti, dan lembur dalam <strong>satu sistem kepegawaian</strong>. Tim SDM memakai data yang sama untuk menghitung gaji setiap bulan.</span></li>
+          <li><span class="copy" lang="en">The mobile app checks each employee’s location when they clock in and saves the entry to their attendance record.</span><span class="copy" lang="id">Saat pegawai mencatat kehadiran lewat ponsel, aplikasi memeriksa lokasi dan menyimpan catatan tersebut di sistem kepegawaian.</span></li>
+          <li><span class="copy" lang="en">I linked maintenance requests to inventory so staff can trace each repair, from who took the job to which materials left the storeroom. The system keeps a record of every stock movement for audits.</span><span class="copy" lang="id">Saya menghubungkan permintaan perbaikan dengan data persediaan. Tim bisa melihat siapa yang menangani setiap pekerjaan dan bahan apa saja yang dipakai. Setiap barang yang masuk dan keluar juga tercatat untuk keperluan audit.</span></li>
+          <li><span class="copy" lang="en">School staff can update student records, take attendance and prepare reports in one place.</span><span class="copy" lang="id">Staf sekolah bisa memperbarui data siswa, mencatat kehadiran, dan menyusun laporan di satu tempat.</span></li>
+          <li><span class="copy" lang="en">I designed the software around how each team works, with room to add new units and processes as the foundation grows.</span><span class="copy" lang="id">Saya merancang sistem agar sesuai dengan cara kerja tiap unit dan mudah dikembangkan saat kebutuhan yayasan bertambah.</span></li>
+          <li><span class="copy" lang="en">I configure the servers, deploy updates and keep the applications running reliably.</span><span class="copy" lang="id">Saya mengatur server, merilis pembaruan, dan menjaga aplikasi tetap stabil serta responsif.</span></li>
+        </ul>
+        </details>
+        <button data-project="0">AKARIS · Al Kautsar Resource Information System <span>+</span></button>
+        <button data-project="8">DMA Mobile <span>+</span></button>
+      </article>
+      <article>
+        <div class="meta">Dec 2020 – Nov 2024 &nbsp; / &nbsp; North Jakarta</div>
+        <h3>Barokah Perkasa Group</h3>
+        <strong>Full-Stack Developer / HRIS Engineer</strong>
+        <p><span class="copy" lang="en">I built an HR system for <strong>more than 750 employees across nine business units</strong>. It brought employee records, performance reviews and crew schedules together.</span><span class="copy" lang="id">Saya mengembangkan sistem SDM untuk <strong>lebih dari 750 karyawan di sembilan unit bisnis</strong>. Tim menggunakan sistem ini untuk mengelola data karyawan, menilai kinerja, dan mengatur jadwal awak kapal.</span></p>
+        <details class="contributions">
+          <summary><span class="copy" lang="en">What I built</span><span class="copy" lang="id">Yang saya kerjakan</span></summary>
+          <ul class="outcomes">
+          <li><span class="copy" lang="en">I moved <strong>360° competency reviews</strong> online. Each round now takes <strong>just a few days</strong>, down from one to two months.</span><span class="copy" lang="id">Setelah <strong>penilaian kompetensi 360°</strong> beralih ke aplikasi, satu putaran penilaian hanya perlu <strong>beberapa hari</strong>. Sebelumnya, proses ini memakan waktu satu hingga dua bulan.</span></li>
+          <li><span class="copy" lang="en">I replaced manual rotation schedules with a shared view of who’s on board and who’s due to take over.</span><span class="copy" lang="id">Saya membuat jadwal rotasi agar koordinator bisa melihat siapa yang sedang bertugas di kapal dan kapan awak pengganti naik.</span></li>
+          <li><span class="copy" lang="en">The system calculates leave entitlements, keeps balances up to date and sends requests to the right approver under company policy.</span><span class="copy" lang="id">Sistem menghitung hak cuti, memperbarui sisa cuti, dan meneruskan pengajuan ke atasan sesuai aturan perusahaan.</span></li>
+          <li><span class="copy" lang="en">I added a renewal history and automatic reminders so HR can follow up before a contract expires.</span><span class="copy" lang="id">Saya menambahkan riwayat perpanjangan kontrak dan pengingat otomatis agar tim SDM bisa menindaklanjuti kontrak sebelum masa berlakunya habis.</span></li>
+          <li><span class="copy" lang="en">I integrated <strong>MBTI, DISC and CPA</strong> assessments into the hiring process so recruiters could review candidates’ results in one place.</span><span class="copy" lang="id">Saya mengintegrasikan tes <strong>MBTI, DISC, dan CPA</strong> ke dalam aplikasi rekrutmen agar tim bisa meninjau hasil tes setiap kandidat di satu tempat.</span></li>
+          <li><span class="copy" lang="en">In the <strong>KPI dashboard</strong>, employees report monthly progress against their targets. Managers can review the figures, ask for changes or approve them.</span><span class="copy" lang="id">Di <strong>dasbor KPI</strong>, karyawan melaporkan capaian bulanan sesuai target. Atasan bisa memeriksa angkanya, meminta perbaikan, atau menyetujui laporan.</span></li>
+          <li><span class="copy" lang="en">I maintained the tools HR relied on for employee records, routine approvals and reporting.</span><span class="copy" lang="id">Saya juga merawat fitur yang dipakai tim SDM sehari-hari untuk memperbarui data karyawan, memproses pengajuan, dan menyusun laporan.</span></li>
+        </ul>
+        </details>
+        <button data-project="2">CSMHR · Enterprise HRIS <span>+</span></button>
+      </article>
+      <article>
+        <div class="meta">Sep 2019 – Nov 2020 &nbsp; / &nbsp; Jakarta</div>
+        <h3>Meraseti Group</h3>
+        <strong>Programming Specialist · HR Division</strong>
+        <p>I built a digital archive for HR, connected employee records to an external attendance system and modeled a warehouse in SketchUp to help plan logistics.</p>
+        <button data-project="5">Digital archive &amp; attendance <span>+</span></button>
+      </article>
+    </div>
+  </section>
+  <section id="about" class="block split">
+    <div class="art" id="art" data-mode="Photo">
+      <div class="photo">
+        <img src="media/abul.webp" id="portrait" alt="Abul Mahasin" loading="lazy" width="1254" height="1254">
+        <canvas aria-hidden="true" id="letters"></canvas>
+      </div>
+      <div class="viewfinder" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="modes" role="group" aria-label="Portrait style">
+        <button aria-pressed="true" data-style="Photo">Photo</button>
+        <button aria-pressed="false" data-style="ASCII" id="ascii">ASCII</button>
+      </div>
+    </div>
+
+    <div class="bio"><h2>About me<span class="dot">.</span></h2>
+      <p><span class="copy" lang="en">I’m a <strong>full-stack engineer</strong>. I build web and mobile apps that make everyday tasks easier, from scheduling shifts to running payroll.</span><span class="copy" lang="id">Saya seorang <strong>full-stack engineer</strong> yang mengembangkan aplikasi web dan mobile untuk memudahkan pekerjaan sehari-hari, mulai dari mengatur jadwal kerja hingga menghitung gaji.</span></p>
+      <p><span class="copy" lang="en">I start by talking to the people who’ll use the software. Once I understand how they work, I design the system, write the code and get it running. After launch, I keep improving it based on what the team needs.</span><span class="copy" lang="id">Sebelum menulis kode, saya biasanya mengobrol dulu dengan orang yang akan memakai aplikasinya. Dari situ, saya merancang sistem, membangun aplikasi, dan menyiapkannya untuk dipakai sehari-hari. Setelah rilis, saya terus menyempurnakannya berdasarkan masukan pengguna.</span></p>
+      <p><span class="copy" lang="en">Much of my work is in HR, from recruitment and attendance to scheduling and performance reviews. I’ve also built tools for schools and for teams that manage repairs and inventory.</span><span class="copy" lang="id">Sebagian besar proyek saya berkaitan dengan SDM, dari rekrutmen dan presensi hingga penjadwalan dan penilaian kinerja. Saya juga mengembangkan aplikasi untuk sekolah serta tim yang menangani perawatan fasilitas dan persediaan barang.</span></p>
+      <h3><span class="copy" lang="en">What changed for the teams</span><span class="copy" lang="id">Hasilnya bagi tim</span></h3>
+      <ul class="outcomes">
+          <li><span class="copy" lang="en">Teams across nine business units can now complete 360° reviews for <strong>over 700 employees</strong> in <strong>just a few days</strong>. The same process used to take one to two months.</span><span class="copy" lang="id">Penilaian 360° untuk <strong>lebih dari 700 karyawan</strong> di sembilan unit bisnis kini selesai dalam <strong>beberapa hari</strong>. Sebelumnya, tim membutuhkan satu hingga dua bulan.</span></li>
+          <li><span class="copy" lang="en">An assessment platform I built can process results for the entire organization in <strong>under 24 hours</strong>.</span><span class="copy" lang="id">Aplikasi penilaian yang saya buat bisa mengolah hasil evaluasi seluruh organisasi dalam <strong>kurang dari 24 jam</strong>.</span></li>
+          <li><span class="copy" lang="en">HR teams can use the same employee, attendance and shift records for payroll. That means less duplicate data entry and fewer discrepancies.</span><span class="copy" lang="id">Tim SDM bisa langsung memakai data pegawai, kehadiran, dan jadwal kerja untuk menghitung gaji. Pekerjaan berulang pun berkurang dan catatan antartim lebih konsisten.</span></li>
+          <li><span class="copy" lang="en">Teams can submit and approve requests in one app, replacing a mix of spreadsheets and manual sign-offs.</span><span class="copy" lang="id">Pengajuan dan persetujuan yang dulu tersebar di beberapa spreadsheet dan diproses manual kini bisa ditangani dalam satu aplikasi.</span></li>
+        </ul>
+      <p><span class="copy" lang="en">My favorite part of the job is finding the small things that slow people down, like typing the same figures twice, and figuring out how to make that step disappear.</span><span class="copy" lang="id">Bagian yang paling saya nikmati adalah menemukan hal kecil yang sering menyita waktu, seperti mengetik angka yang sama dua kali, lalu mencari cara agar langkah itu tak perlu diulang.</span></p>
+      <a href="#contact" class="pill outline">Get in touch <svg><use href="#mail"/></svg></a>
+    </div>
+  </section>
+  <footer id="contact">
+    <h2>Let’s talk<span class="dot">.</span></h2>
+    <div class="email"><a href="mailto:abulmahasin88@gmail.com">abulmahasin88@gmail.com</a><button aria-label="Copy email address" id="copyButton"><svg><use href="#copy"/></svg></button></div><span role="status" id="copied"></span>
+    <div class="bottom"><small>© Abul Mahasin</small><a href="https://www.linkedin.com/in/abulmahasin/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/abulmahasin" target="_blank" rel="noopener">GitHub</a><a href="Abul-Mahasin.pdf" download>CV</a><a href="#">Back to top</a></div>
+  </footer>
+</div>
+</main>
+<dialog id="lightbox" aria-label="Project screenshots">
+  <div class="imageHeader"><span id="zoomLabel"></span><button id="closeZoom" aria-label="Close image"><svg><use href="#close"/></svg></button></div>
+  <div id="largeImage"></div>
+  <div class="imageControls"><button id="backZoom" aria-label="Previous screenshot">←</button><output id="zoomCount"></output><button id="forwardZoom" aria-label="Next screenshot">→</button></div>
+</dialog>
+<dialog id="detail" aria-labelledby="caseTitle">
+  <div class="modalHead"><span id="category" class="meta"></span><button id="closeCase" aria-label="Close project"><svg><use href="#close"/></svg></button></div>
+  <div id="story"></div>
+</dialog>
+</body>
+</html>
