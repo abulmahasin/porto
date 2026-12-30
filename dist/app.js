@@ -1,6 +1,6 @@
 let data = [], originalItems = []
 const $ = selector => document.querySelector(selector)
-const featured = [0, 8, 1, 2, 4]
+const featured = [0, 9, 8, 1, 2, 4]
 const projectOrder = () => [...featured,...data.map((_,i)=>i).filter(i=>!featured.includes(i))]
 const clockFormat = new Intl.DateTimeFormat('en-GB', {
   timeZone: 'Asia/Jakarta', hour: '2-digit', minute: '2-digit', second: '2-digit'
@@ -59,7 +59,7 @@ function asset(path, alt, cls = '') {
 function projectThumb(item,i){
   const tile=node('span','indexArt')
   tile.setAttribute('aria-hidden','true')
-  const src=item.layout==='kpi'?item.screens[0][0]:item.screens?.find(([url,label])=>/dashboard|dasbor/i.test(label))?.[0]||item.cover
+  const src=['abux','kpi'].includes(item.layout)?item.screens[0][0]:item.screens?.find(([url,label])=>/dashboard|dasbor/i.test(label))?.[0]||item.cover
   if(src)tile.append(asset(src,''))
   else{
     const icons={
@@ -104,11 +104,12 @@ function buildIndex() {
       b.classList.add('leadProject')
       if(item.layout==='dma')b.classList.add('dmaProject')
       const copy = node('span','featureText')
-      copy.append(node('span','meta',item.layout==='kpi' ? item.organization : item.layout==='dma' ? 'Maintenance  /  Mobile + Web' : 'HRIS  /  Web + Android + iOS'),node('b','',item.title),
-        node('span','hook',item.hook),node('span','viewCase','View case study  ↗'))
-      if(item.layout==='kpi'){
-        b.classList.add('kpiProject')
-        const image=node('span','kpiCover')
+      const desktop = item.layout==='abux'
+      copy.append(node('span','meta',desktop ? 'Desktop application' : item.layout==='kpi' ? item.organization : item.layout==='dma' ? 'Maintenance  /  Mobile + Web' : 'HRIS  /  Web + Android + iOS'),node('b','',item.title),
+        node('span','hook',item.hook),node('span','viewCase','View case study'))
+      if(desktop || item.layout==='kpi'){
+        b.classList.add(desktop ? 'abuxProject' : 'kpiProject')
+        const image=node('span','screenCover')
         image.append(asset(item.screens[0][0],''))
         b.append(copy,image)
         $('#covers').append(b)
@@ -170,12 +171,19 @@ function project(i) {
   detail.classList.toggle('mobileCase',!!item.screens)
   if (item.cover && !item.screens) content.append(asset(item.cover, '', 'banner'))
   content.append(node('p', '', item.summary),node('p', 'skills', item.skills))
+  if(item.github){
+    const source=node('a','repoLink','View on GitHub')
+    source.href=item.github
+    source.target='_blank'
+    source.rel='noopener noreferrer'
+    content.append(source)
+  }
   if(item.layout==='kpi')content.append(kpiDemo())
   if (item.infographic) content.append(infographic(item))
   if (item.screens) content.append(gallery(item))
   if(item.modules){
     const section=node('section','modules')
-    const title=node('h3','','HRIS modules')
+    const title=node('h3','',item.layout==='abux'?'Key features':'HRIS modules')
     const appendEntries=rows=>{
       for(const [label,description] of rows){
         const entry=node('details')
@@ -402,7 +410,7 @@ function gallery(item) {
   }
   if(split===0){
     releases.className='webLabel'
-    releases.textContent=tr('Web application')
+    releases.textContent=tr(item.layout==='abux'?'Desktop application':'Web application')
   }
   const stores = node('div','releases')
   if(item.play || item.apple)for (const [label,url] of [['Google Play',item.play],['App Store',item.apple]]) {
@@ -457,7 +465,7 @@ function gallery(item) {
     const info=node('span','screenTitle',title)
     b.append(thumb,info)
     const small=node('button',i>=split?'wide':'')
-    small.setAttribute('aria-label',(i>=split?'Web':'Mobile')+' · '+title)
+    small.setAttribute('aria-label',(item.layout==='abux'?'Desktop':i>=split?'Web':'Mobile')+' · '+title)
     small.append(asset(screens[i][0],''))
     small.onclick=()=>select(i)
     strip.append(small)

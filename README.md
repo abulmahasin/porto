@@ -16,9 +16,10 @@ Untuk hosting statis, unggah isi folder dist. Sebelum dibagikan kepada publik, p
 
 ## Menjelajahi karya
 
+- Kartu Abux membuka studi kasus aplikasi desktop, fitur, galeri, dan tautan GitHub. Sumber deskripsi dan kelima screenshot WebP di dist/media/abux adalah [README, package.json, dan docs/screenshots Abux](https://github.com/abulmahasin/abux/tree/58f6e619df3ea8d3c5213398ae0fac5a64e0c941).
 - Klik kartu AKARIS di beranda atau buka Projects. Pilih Mobile app untuk enam tampilan atau Admin web untuk tiga tampilan. Klik gambar untuk memperbesarnya. Gunakan tombol panah untuk melihat gambar berikutnya dan Esc untuk kembali.
 - DMA Mobile memiliki tiga layar Mobile app untuk petugas dan pegawai serta dua layar Admin web. Klik gambar untuk melihat versi besar. Properti webStart menunjukkan indeks awal tampilan web.
-- All projects membuka sembilan proyek. Demo penilaian 360°, maintenance dan KPI menggunakan data simulasi dan berjalan lokal.
+- All projects membuka sepuluh proyek. Demo penilaian 360°, maintenance dan KPI menggunakan data simulasi dan berjalan lokal.
 - Daftar proyek ada di dist/projects.json. Untuk menambahkan URL App Store resmi, isi properti apple pada AKARIS. Properti play berisi URL Google Play. Objek screens menyimpan pasangan berkas, judul dan keterangan. Sumber gambar AKARIS tersimpan di dist/media/akaris.
 - Jika mengubah urutan proyek, sesuaikan indeks featured dan demos di dist/app.js dan data-project pada dist/index.html.
 - Bagian About menampilkan potret biasa dan mode ASCII. Untuk mengganti CV, gunakan nama dist/Abul-Mahasin.pdf.

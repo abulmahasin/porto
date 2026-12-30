@@ -267,13 +267,63 @@ const idProjects = [
         "Admin meninjau dan menyetujui tiket, menugaskan teknisi, serta memantau tingkat penyelesaian. Peringatan stok menunjukkan bahan yang perlu diisi ulang."
       ]
     ]
+  },
+  {
+    "organization": "Proyek mandiri",
+    "hook": "Pantau server, cek perubahan berkas, dan kembalikan rilis sebelumnya dari satu aplikasi desktop.",
+    "summary": "Saya membuat Abux untuk pengembang yang mengelola server sendiri. Terminal SSH, SFTP, dan pengelola basis data tersedia dalam satu aplikasi untuk macOS, Windows, dan Linux. Setiap rilis punya folder tersendiri sehingga versi yang sedang berjalan tetap aktif jika proses build gagal.",
+    "modules": [
+      [
+        "Terminal SSH dan transfer berkas",
+        "Buka terminal dan bandingkan folder lokal dengan folder di server sebelum menyinkronkan berkas lewat SFTP."
+      ],
+      [
+        "Basis data dan pencadangan",
+        "Akses MySQL lewat koneksi SSH dan jadwalkan pencadangan ke komputer. Abux memeriksa hasilnya secara otomatis."
+      ],
+      [
+        "Rilis dan rollback",
+        "Aktifkan kembali rilis sebelumnya tanpa mengulang proses build. Jika pemeriksaan setelah rilis gagal, Abux otomatis kembali ke versi sebelumnya."
+      ],
+      [
+        "Pengaturan lingkungan",
+        "Periksa variabel .env dengan nilai sensitif yang disamarkan. Abux membuat cadangan sebelum menyimpan perubahan."
+      ],
+      [
+        "Kondisi dan keamanan server",
+        "Pantau penggunaan sumber daya di beberapa server dan tinjau temuan keamanan tanpa mengubah konfigurasi server."
+      ]
+    ],
+    "screens": [
+      [
+        "Riwayat rilis",
+        "Lihat rilis yang aktif dan pilih versi sebelumnya untuk diaktifkan kembali."
+      ],
+      [
+        "Sinkronisasi folder",
+        "Periksa berkas yang akan diunggah, diunduh, atau dihapus sebelum menyetujui perubahan."
+      ],
+      [
+        "Dasbor server",
+        "Pantau penggunaan CPU, memori, dan penyimpanan serta layanan yang bermasalah."
+      ],
+      [
+        "Pengaturan lingkungan",
+        "Editor menandai variabel yang belum diisi dan hak akses berkas yang terlalu luas."
+      ],
+      [
+        "Pemindaian keamanan",
+        "Tinjau temuan berdasarkan tingkat risiko dan ekspor laporan dalam format Markdown."
+      ]
+    ]
   }
 ]
 const idText={
+'Developer tools':'Alat pengembang','Desktop application':'Aplikasi desktop','Key features':'Fitur utama','View on GitHub':'Lihat di GitHub',
 'Projects':'Proyek','Experience':'Pengalaman','About':'Tentang','Contact':'Kontak','Download CV':'Unduh CV','Navigation menu':'Menu navigasi','Introduction':'Perkenalan','Developer':'Pengembang','Full-Stack Developer':'Full-Stack Developer','Technologies':'Teknologi','View projects':'Lihat proyek',
 'I build web and mobile apps for schools, shipping companies and HR teams.':'Saya membuat aplikasi web dan mobile untuk sekolah, perusahaan pelayaran, dan tim SDM.',
 'Admin web':'Web admin','Mobile app':'Aplikasi mobile','Explore AKARIS for web, Android and iOS':'Jelajahi AKARIS untuk web, Android, dan iOS','Drag to rotate Abul’s portrait':'Seret untuk memutar potret Abul','Drag to rotate':'Seret untuk memutar','3D avatar of Abul Mahasin wearing black glasses':'Avatar 3D Abul Mahasin berkacamata hitam',
-'Selected work':'Proyek pilihan','Project index':'Daftar proyek','All projects':'Semua proyek','Filter projects':'Filter proyek','All':'Semua','Web & mobile':'Web dan mobile','Enterprise':'Perusahaan','Operations':'Operasional','Creative':'Kreatif','Education':'Pendidikan','View case study  ↗':'Lihat studi kasus ↗','Maintenance  /  Mobile + Web':'Pemeliharaan / Mobile + Web','HRIS modules':'Modul HRIS','Next project':'Proyek berikutnya',
+'Selected work':'Proyek pilihan','Project index':'Daftar proyek','All projects':'Semua proyek','Filter projects':'Filter proyek','All':'Semua','Web & mobile':'Web dan mobile','Enterprise':'Perusahaan','Operations':'Operasional','Creative':'Kreatif','Education':'Pendidikan','View case study':'Lihat studi kasus','Maintenance  /  Mobile + Web':'Pemeliharaan / Mobile + Web','HRIS modules':'Modul HRIS','Next project':'Proyek berikutnya',
 'Dec 2024 – Present / Lampung':'Des 2024 – Sekarang / Lampung','Dec 2020 – Nov 2024 / North Jakarta':'Des 2020 – Nov 2024 / Jakarta Utara',
 'Full-Stack Developer · Business Process Automation':'Full-Stack Developer · Otomatisasi Proses Bisnis',
 'CSMHR · Enterprise HRIS':'CSMHR · HRIS Perusahaan','Programming Specialist · HR Division':'Spesialis Pemrograman · Divisi SDM','Digital archive & attendance':'Arsip digital dan presensi',
@@ -323,7 +373,7 @@ const englishDescription=description.content
 function setLanguage(lang){
  document.documentElement.lang=lang
  document.title='Abul Mahasin — '+tr('Full-Stack Developer')
- description.content=isID()?'Portofolio Abul Mahasin. Jelajahi AKARIS, DMA Mobile, AC Maintenance Request, dan CSMHR dengan fitur penilaian kinerja 360°.':englishDescription
+ description.content=isID()?'Portofolio Abul Mahasin. Jelajahi Abux, AKARIS, dan aplikasi web, mobile, serta desktop yang saya kembangkan.':englishDescription
  localizedNodes.forEach(update=>update())
  for(const btn of document.querySelectorAll('[data-lang]'))btn.setAttribute('aria-pressed',btn.dataset.lang===lang)
  document.querySelector('#languages').setAttribute('aria-label',isID()?'Bahasa':'Language')
