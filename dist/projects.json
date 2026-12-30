@@ -395,5 +395,65 @@
       ]
     ],
     "layout": "dma"
+  },
+  {
+    "title": "Abux",
+    "category": "Developer tools",
+    "organization": "Independent project",
+    "layout": "abux",
+    "hook": "Check a server, preview file changes and roll back a release from one desktop app.",
+    "summary": "I built Abux for developers who manage their own servers. It brings an SSH terminal, SFTP and database tools together on macOS, Windows and Linux. Each deployment gets a separate directory, so a failed build leaves the current release running.",
+    "skills": "Electron • xterm.js • ssh2 • mysql2 • libsodium",
+    "github": "https://github.com/abulmahasin/abux",
+    "modules": [
+      [
+        "SSH and file transfers",
+        "Open a terminal and compare local and remote folders before syncing files over SFTP."
+      ],
+      [
+        "Databases and backups",
+        "Access MySQL through an SSH tunnel and schedule verified backups to your computer."
+      ],
+      [
+        "Releases and rollback",
+        "Switch to an earlier release without rebuilding it. If a post-deployment check fails, Abux switches back automatically."
+      ],
+      [
+        "Environment settings",
+        "Review .env variables with sensitive values masked. Abux backs up the file before saving changes."
+      ],
+      [
+        "Server health and security",
+        "Check resource usage across hosts and review findings from a read-only security scan."
+      ]
+    ],
+    "webStart": 0,
+    "screens": [
+      [
+        "media/abux/rilis-rollback.webp",
+        "Release history",
+        "The active release appears alongside earlier builds available for rollback."
+      ],
+      [
+        "media/abux/sinkron.webp",
+        "Folder sync",
+        "Preview uploads, downloads and deletions before applying changes."
+      ],
+      [
+        "media/abux/dashboard.webp",
+        "Server dashboard",
+        "Compare CPU, memory and disk usage and spot services that need attention."
+      ],
+      [
+        "media/abux/env.webp",
+        "Environment settings",
+        "The editor flags missing variables and file permissions that are too broad."
+      ],
+      [
+        "media/abux/keamanan.webp",
+        "Security scan",
+        "Review findings by severity and export the report as Markdown."
+      ]
+    ]
   }
 ]

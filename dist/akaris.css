@@ -4,10 +4,10 @@
 .print .devices{aspect-ratio:1.065}
 .print .devices img,.print .devices img+img{width:48%}
 .print .devices img+img{left:47%;top:24%}
-.leadProject{display:grid;grid-template-columns:45% 55%;grid-column:1/-1;align-items:stretch;background:#17171a;border-radius:14px;overflow:hidden;margin-bottom:1.4vw}
+.leadProject{display:grid;grid-template-columns:45% 55%;grid-column:1/-1;align-items:stretch;background:#17171a;border-radius:14px;overflow:hidden}
 .featureText{align-self:center;padding:10% 9%}
 .leadProject .meta{margin:0;color:#bdbdc4;font-size:clamp(.72rem,1vw,.96rem)}
-.leadProject b{font-size:clamp(3.4rem,6.2vw,7rem);font-weight:595;margin:.2em 0;letter-spacing:-.063em}
+.leadProject b{font-size:clamp(2.4rem,4.15vw,4.4rem);font-weight:595;margin:.2em 0;letter-spacing:-.063em}
 .leadProject .hook{max-width:30em;color:#d3d3d8}
 .viewCase{display:block;margin-top:2.2em;letter-spacing:-.02em;text-decoration:underline;text-underline-offset:5px;text-decoration-color:#ffffff50;font-size:clamp(1rem,1.35vw,1.55rem)}
 .leadProject .devices{min-height:29vw;max-height:550px;border-radius:0}
@@ -202,10 +202,10 @@
 .mobileCase #story .modules .engineering p{margin:4px 0 0;font-size:.95rem}
 .modules details+h3{margin-top:32px}
 
-.kpiProject b{font-size:clamp(2.2rem,4.35vw,5rem)}
-.kpiCover{display:grid;place-items:center;padding:7%;background:linear-gradient(135deg,#9ab8ff,#5046be)}
-.kpiCover img{display:block;width:100%;box-shadow:0 12px 32px #20246144;border-radius:2%;transition:transform .45s}
-.kpiProject:hover img{transform:scale(1.025)}
+.kpiProject b{font-size:clamp(2rem,3.65vw,3.9rem)}
+.screenCover{display:grid;place-items:center;padding:7%;background:linear-gradient(135deg,#9ab8ff,#5046be)}
+.screenCover img{display:block;width:100%;box-shadow:0 12px 32px #20246144;border-radius:2%;transition:transform .45s}
+.leadProject:hover .screenCover img{transform:scale(1.025)}
 .kpiDemo{margin:24px 0 36px;background:#f6f7ff;color:#1e2743;padding:clamp(14px,3vw,32px);border-radius:16px;color-scheme:light}
 .kpiTop,.kpiActions,.kpiTotal{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:space-between}
 .kpiTop h3{font-size:clamp(1.3rem,2vw,1.75rem);outline:none}
@@ -231,3 +231,9 @@
  .kpiGrid div small{display:inline;margin-right:7px}
  .kpiActions button{flex:1 1 100%}
 }
+
+/* Desktop application case study */
+.abuxProject .screenCover{background:linear-gradient(140deg,#ff8951,#d53c11 85%);padding:6%}
+.abuxProject .screenCover img{box-shadow:0 12px 30px #38100747}
+.repoLink{border:1px solid #ffffff52;border-radius:8px;padding:10px 16px;font-size:.96rem}
+.repoLink:hover{border-color:var(--accent)}
